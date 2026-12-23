@@ -2,6 +2,8 @@
 
 ShopSense AI is a retail operations copilot for SME clothing shops. It helps owners upload existing business data, import supplier memos, track inventory health, understand festival demand, ask natural-language business questions, and receive grounded AI advice in English or Bangla.
 
+Live link: sme-ai-dashboard.vercel.app
+
 ## Current Product Scope
 
 - Additive CSV import with flexible schema detection
